@@ -1,5 +1,5 @@
-Wiki of PandwarfDefenderProject
-***
+# PandwarfDefenderProject
+Now PandwaRF can also protect your home...
 
 Pandwarf Defender is an Android Application :
 * able to **catch any radio signal** at a given frequency,
@@ -10,26 +10,39 @@ Pandwarf Defender is an Android Application :
 Easy to use..
 you need a PandwaRF : https://pandwarf.com/
 
-__To protect your alarm proceed in three steps only__
+__To protect your alarm proceed in two steps only__
 
-1) Connect the app to your PandwaRF:
+1) Connect the app to your PandwaRF
 
-[[https://github.com/GRnice/PandwarfDefenderProject/tree/master/wiki/connect_shoot.png]]
+<table>
+<tr>
+<td>
+<img height="500" src="https://github.com/GRnice/PandwarfDefenderProject/blob/master/wiki/Pairing-disconnected.png"/>
+</td>
+<td>
+<img height="500" src="https://github.com/GRnice/PandwarfDefenderProject/blob/master/wiki/Pairing-scan.png"/>
+</td>
+<td>
+<img height="500" src="https://github.com/GRnice/PandwarfDefenderProject/blob/master/wiki/Pairing-connected.png"/>
+</td>
+</tr>
+</table>
 
-2) analyzes the radio frequencies of the environment
+2) Protect your alarm !
 
-![Threshold finder](https://github.com/GRnice/PandwarfDefenderProject/tree/master/wiki/protect_shoot.png)
+<table>
+<tr>
+<td>
+<img height="500" src="https://github.com/GRnice/PandwarfDefenderProject/blob/master/wiki/frag-protection.png"/>
+</td>
+</tr>
+</table>
 
-3) Protect your alarm !
 
-[[https://github.com/GRnice/PandwarfDefenderProject/tree/master/wiki/protect_shoot.png]]
+If you want custom any parameters to improve if necessary, check the advanced mode in the page "Protection".
+Otherwise the app do the work for you.
 
-
-You can custom any parameters to improve if necessary.
-(I will explain all parameters later.)
+__the page "Signal Measurement" evaluates the average signal strength.__
 
 If you have many alarms you can save/load many configurations.
 Configurations are by default stored in *Documents/PandwarfDefender/configs*
-
-Next Iteration:
-Contact a server when a brute force attack is detected :)))
