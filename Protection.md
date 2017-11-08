@@ -21,5 +21,5 @@ Auto check is disabled when you __check "Advanced mode"__
 
 ## Tips
 * Start an auto-check
-* Save the configurations when the auto-check is done
+* Save the configuration when the auto-check is done
 * __So you can reuse the configuration found by autocheck__
