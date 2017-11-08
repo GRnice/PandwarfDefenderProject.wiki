@@ -23,4 +23,4 @@ Auto check is disabled when you __check "Advanced mode"__
 * Start an auto-check
 * __Save__ the configuration when the auto-check is done
 * So you can reuse the configuration found by autocheck by __loading__ this same config
-* Next time __you will not have to run an autocheck__ (click on "yes" instead "No, check for me the best param...")
+* Next time __you will not have to run an autocheck__ ,click on "yes" instead "No, check for me the best param..." (subject to placing the pandwarf in the same place)
