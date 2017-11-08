@@ -18,3 +18,8 @@ When the auto-check is done, all widgets are __updated__ with the found paramete
 
 * The Advanced mode is for people who want to optimize detection, but the autocheck already doing the job well ;)
 Auto check is disabled when you __check "Advanced mode"__
+
+## Tips
+* Start an auto-check
+* Save the configurations when the auto-check is done
+* __So you can reuse the configuration found by autocheck__
