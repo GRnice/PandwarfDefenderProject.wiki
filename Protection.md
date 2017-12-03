@@ -20,6 +20,9 @@ When the auto-check is done, all widgets are __updated__ with the found paramete
 Auto check is disabled when you __check "Advanced mode"__
 
 ## Tips 1
+the auto scan time is about __1 ~ 2min__
+
+## Tips 2
 * Start an auto-check
 * __Save__ the configuration when the auto-check is done
 * So you can reuse the configuration found by autocheck by __loading__ this same config
