@@ -10,7 +10,7 @@
 
 Two modes are proposed:
 * The Non advanced mode is for all those who want to protect their alarm system without worrying about the parameters.
-  The autocheck is executed when you __uncheck "Advanced mode"__ and you click on __"No, check for me..."__.
+  The autocheck is executed when you __uncheck "Advanced mode"__ and you click on __"Yes"__.
 
 When the auto-check is done, all widgets are __updated__ with the found parameters and the protection process is automatically __started__
 
